@@ -210,13 +210,3 @@ Perfect Order Rate = Orders meeting ALL criteria ÷ Total Orders
 Build a binary flag for each order across all required dimensions: on time (Y/N), in full (Y/N), no damage (Y/N), correct documentation (Y/N), no invoice dispute (Y/N). An order is "perfect" only if all flags = TRUE. Use `CALCULATE` with `COUNTROWS` filtered to all conditions simultaneously. The multiplicative decomposition (OT% × IF% × No Damage% × ...) can also be shown to illustrate how individual component rates compound into overall perfect order performance.
 
 ---
-
-## How to Use This Framework
-
-This repository is designed as a reference for supply chain and BI practitioners building decision-grade reporting in Power BI. Each KPI section can be used independently — select the metrics most relevant to your business context and adapt the DAX logic to your specific data model.
-
-For questions, feedback, or collaboration, connect on [LinkedIn](https://www.linkedin.com/in/mikloszpiotr) or explore the broader portfolio at [mikloszpiotr.github.io](https://mikloszpiotr.github.io).
-
----
-
-*Built by Piotr Mikłosz — Supply Chain Analytics & Solution Leader*
